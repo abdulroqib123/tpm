@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mentorship Application Form</title>
+  </head>
+  <body>
+    <h1>Apply For The Mentorship</h1>
+
+    <main>
+      <form
+        action="https://example.com/process-mentorship-application-form"
+        method="post"
+      >
+        <fieldset>
+          <legend>Personal Information</legend>
+
+          <p>
+            <label for="name">Full name:</label>
+            <input type="text" name="fullName" id="name" required />
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" name="email" id="email" required />
+          </p>
+
+          <p>
+            <label for="phone">Phone:</label>
+            <input type="tel" name="phone" id="phone" />
+          </p>
+
+          <p>
+            <label for="birthday">Date of birth:</label>
+            <input type="date" name="birthday" id="birthday" />
+          </p>
+
+          <fieldset>
+            <legend>Gender:</legend>
+            <label>
+              <input type="radio" name="gender" value="male" />
+              Male
+            </label>
+
+            <label>
+              <input type="radio" name="gender" value="female" />
+              Female
+            </label>
+
+            <label>
+              <input
+                type="radio"
+                name="gender"
+                id="preferNotToSay"
+                value="preferNotToSay"
+              />
+              Prefer not to say
+            </label>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <legend>Developer Information</legend>
+
+          <p>
+            <label for="experienceLevel">Current experience level:</label>
+            <select name="experienceLevel" id="experienceLevel" required>
+              <option value="">select a level</option>
+              <option value="beginner">Beginner</option>
+              <option value="intermediate">Intermediate</option>
+              <option value="advanced">Advanced</option>
+            </select>
+          </p>
+
+          <fieldset>
+            <legend>Area of interest:</legend>
+
+            <label for="frontend">
+              <input type="checkbox" name="interest" value="frontend" />
+              Frontend
+            </label>
+
+            <label for="backend">
+              <input type="checkbox" name="interest" value="backend" />
+              Backend
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Prefered learning track:</legend>
+
+            <label>
+              <input
+                type="radio"
+                name="learningTrack"
+                value="frontend"
+                required
+              />
+              Frontend Development
+            </label>
+
+            <label>
+              <input
+                type="radio"
+                name="learningTrack"
+                value="backend"
+                required
+              />
+              Backend Development
+            </label>
+
+            <label>
+              <input
+                type="radio"
+                name="learningTrack"
+                value="fullstack"
+                required
+              />
+              Fullstack Development
+            </label>
+          </fieldset>
+
+          <p>
+            <label for="githubProfile">GitHub profile URL:</label>
+            <input type="url" name="githubProfile" id="githubProfile" />
+          </p>
+
+          <p>
+            <label for="reasonForJoining">Why you want to join:</label>
+            <textarea
+              minlength="150"
+              maxlength="300"
+              name="reasonForJoining"
+              id="reasonForJoining"
+              required
+            ></textarea>
+          </p>
+        </fieldset>
+
+        <p>
+          <label for="availability"
+            >How many hours can you realisticaly put into learning per
+            day?</label
+          >
+          <select name="availability" id="availability" required>
+            <option value="">Select an option</option>
+            <option value="1">1 hour</option>
+            <option value="2">2 hours</option>
+            <option value="3">3 hours</option>
+            <option value="4">4 hours</option>
+            <option value="5">5 hours</option>
+          </select>
+        </p>
+
+        <label for="agreement">
+          <input type="checkbox" name="agreement" id="agreement" required />
+          I confirm that i have read and agree to the
+          <a href="rules.html" target="_blank" rel="noopener noreferrer"
+            >mentorship rules</a
+          >
+        </label>
+
+        <button type="submit">Submit application</button>
+      </form>
+    </main>
+  </body>
+</html>
