@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+  </head>
+  <body>
+    <header>
+          <h1>Contact Us</h1>
+
+      <nav>
+        <ul>
+  <li><a href="index.html">Home</a></li>
+  <li><a href="about.html">About</a></li>
+  <li><a href="blog.html">Blog</a></li>
+  <li><a href="services.html">Services</a></li>
+  <li><a href="contact.html">Contact</a></li>
+  <li><a href="pages/application.html">Application</a></li>
+</ul>
+      </nav>
+    </header>
+
+    <main>
+<p>Have a question or need help with a digital project? Get in touch with our team. We would be happy to discuss your requirements.</p>
+
+<article>
+     
+      <ul>
+            <li><strong>Email:</strong> <a href="mailto:info@scian.example">info@scian.example</a></li>
+            <li><strong>Telephone:</strong> <a href="tel:+49123456789">+49 123 456789</a></li>
+            <li><strong>Address:</strong> <address>Tech street 15, 12345 Node, Scybud City</address></li>
+      </ul>
+</article>
+
+<section>
+      <h2>Contact form</h2>
+      <form method="post" action="https://scian.example/contact-us-form">
+      <p>
+            <label for="name">Name</label>
+            <input type="text" name="name" id="name" required>
+      </p>
+
+      <p>
+            <label for="email">Email</label>
+            <input type="email" name="email" id="email" required>
+      </p>
+
+      <p>
+            <label for="telephone">Telephone number</label>
+            <input type="tel" name="telephone" id="telephone">
+      </p>
+
+      <p>
+            <label for="serviceRequired">Service required</label>
+            <select name="serviceRequired" id="serviceRequired" required>
+                  <option value="">Select a service</option>
+                  <option value="web-development">Web Development</option>
+                  <option value="website-maintainance">Website maintainance</option>
+                  <option value="technical-consulting">Technical consulting</option>
+                  <option value="other">Other</option>
+            </select>
+      </p>
+
+      <fieldset>
+            <legend>Prefered contact method</legend>
+            <label>
+                  <input type="radio" name="contactMethod" value="email">
+                  Email
+            </label>
+            <label>
+                  <input type="radio" name="contactMethod" value="telephone">
+                  Telephone
+            </label>
+      </fieldset>
+
+      <fieldset>
+            <legend>Additional services</legend>
+
+            <label>
+                  <input type="checkbox" name="website-hosting" value="website-hosting">
+                  Website hosting
+            </label>
+            <label>
+                  <input type="checkbox" name="website-maintainance-service" value="website-maintainance-service">
+                  Website maintainance
+            </label>
+            <label>
+                  <input type="checkbox" name="seo-consultation" value="seo-consultation">
+                  SEO consultation
+            </label>
+      </fieldset>
+
+      <p>
+            <label for="message">Message</label>
+            <textarea name="message" id="message" required minlength="100" maxlength="300"></textarea>
+      </p>
+
+      <button type="submit">Send message</button>
+</form>
+</section>
+    </main>
+
+    <footer>
+  <p>&copy; 2026 Scian. All rights reserved.</p>
+</footer>
+
+  </body>
+</html>
