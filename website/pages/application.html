@@ -1,124 +1,154 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
     <title>Application</title>
   </head>
   <body>
     <header>
-          <h1>Application</h1>
+      <h1>Application</h1>
 
       <nav>
         <ul>
-  <li><a href="../index.html">Home</a></li>
-  <li><a href="../about.html">About</a></li>
-  <li><a href="../blog.html">Blog</a></li>
-  <li><a href="../services.html">Services</a></li>
-  <li><a href="../contact.html">Contact</a></li>
-  <li><a href="application.html">Application</a></li>
-</ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../services.html">Services</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+          <li><a href="application.html">Application</a></li>
+        </ul>
       </nav>
     </header>
 
     <main>
-<p>Are you passionate about technology and interested in working with a creative team? TechNova is always interested in connecting with motivated people.</p>
-
-<section>
-      <h2>Available positions</h2>
-
-      <ul>
-            <li>Junior Web Developer</li>
-            <li>UI/UX Designer</li>
-            <li>Digital Marketing Assistant</li>
-      </ul>
-
-      <p>Want to join the team? Send your application using the <a href="#application-form">application form</a> bellow</p>
-</section>
-
-<section id="application-form">
-      <h2>Application form</h2>
-      
-      <form method="post" action="https://scian.example/application-form">
       <p>
+        Are you passionate about technology and interested in working with a
+        creative team? Scian is always interested in connecting with motivated
+        people.
+      </p>
+
+      <section>
+        <h2>Available positions</h2>
+
+        <ul>
+          <li>Junior Web Developer</li>
+          <li>UI/UX Designer</li>
+          <li>Digital Marketing Assistant</li>
+        </ul>
+
+        <p>
+          Want to join the team? Send your application using the
+          <a href="#application-form">application form</a> bellow
+        </p>
+      </section>
+
+      <section id="application-form">
+        <h2>Application form</h2>
+
+        <form method="post" action="https://scian.example/application-form">
+          <p>
             <label for="name">Name</label>
-            <input type="text" name="name" id="name" required>
-      </p>
+            <input type="text" name="name" id="name" required >
+          </p>
 
-      <p>
+          <p>
             <label for="email">Email</label>
-            <input type="email" name="email" id="email" required>
-      </p>
+            <input type="email" name="email" id="email" required >
+          </p>
 
-      <p>
+          <p>
             <label for="telephone">Telephone number</label>
-            <input type="tel" name="telephone" id="telephone">
-      </p>
+            <input type="tel" name="telephone" id="telephone" >
+          </p>
 
-      <p>
+          <p>
             <label for="positionApplyingFor">Position applying for</label>
-            <select name="positionApplyingFor" id="positionApplyingFor" required>
-                  <option value="">Select a Position</option>
-                  <option value="web-development">Junior Web Developer</option>
-                  <option value="website-maintainance">UI/UX Designer</option>
-                  <option value="technical-consulting">Digital Marketing Assistant</option>
+            <select
+              name="positionApplyingFor"
+              id="positionApplyingFor"
+              required
+            >
+              <option value="">Select a Position</option>
+              <option value="web-development">Junior Web Developer</option>
+              <option value="website-maintainance">UI/UX Designer</option>
+              <option value="technical-consulting">
+                Digital Marketing Assistant
+              </option>
             </select>
-      </p>
+          </p>
 
-      <fieldset>
+          <fieldset>
             <legend>Experience level</legend>
             <label>
-                  <input type="radio" name="experienceLevel" value="beginner">
-                  Beginner
+              <input type="radio" name="experienceLevel" value="beginner" >
+              Beginner
             </label>
             <label>
-                  <input type="radio" name="experienceLevel" value="intermediate">
-                  Intermediate
+              <input type="radio" name="experienceLevel" value="intermediate" >
+              Intermediate
             </label>
             <label>
-                  <input type="radio" name="experienceLevel" value="advanced">
-                  Advanced
+              <input type="radio" name="experienceLevel" value="advanced" >
+              Advanced
             </label>
-      </fieldset>
+          </fieldset>
 
-      <fieldset>
+          <fieldset>
             <legend>Skills</legend>
 
             <label>
-                  <input type="checkbox" name="website-hosting" value="website-hosting">
-                  Website hosting
+              <input
+                type="checkbox"
+                name="website-hosting"
+                value="website-hosting"
+              >
+              Website hosting
             </label>
             <label>
-                  <input type="checkbox" name="website-maintainance-service" value="website-maintainance-service">
-                  Website maintainance
+              <input
+                type="checkbox"
+                name="website-maintainance-service"
+                value="website-maintainance-service"
+              >
+              Website maintainance
             </label>
             <label>
-                  <input type="checkbox" name="seo-consultation" value="seo-consultation">
-                  SEO consultation
+              <input
+                type="checkbox"
+                name="seo-consultation"
+                value="seo-consultation"
+              >
+              SEO consultation
             </label>
-      </fieldset>
+          </fieldset>
 
-      <p>
+          <p>
             <label for="motivation">Message</label>
-            <textarea name="motivation" id="motivation" required minlength="100" maxlength="300"></textarea>
-      </p>
+            <textarea
+              name="motivation"
+              id="motivation"
+              required
+              minlength="100"
+              maxlength="300"
+            ></textarea>
+          </p>
 
-      <p>
+          <p>
             <label for="confirm">
-                  <input type="checkbox" name="confirm" id="confirm" required>
-                  I consent that my data be processed for the purpose of this submision
+              <input type="checkbox" name="confirm" id="confirm" required >
+              I consent that my data be processed for the purpose of this
+              submision
             </label>
-      </p>
+          </p>
 
-      <button type="submit">Submit Application</button>
-</form>
-</section>
-
+          <button type="submit">Submit Application</button>
+        </form>
+      </section>
     </main>
 
     <footer>
-  <p>&copy; 2026 Scian. All rights reserved.</p>
-</footer>
-
+      <p>&copy; 2026 Scian. All rights reserved.</p>
+    </footer>
   </body>
 </html>
