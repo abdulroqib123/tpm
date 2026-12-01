@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta charset="UTF-8">
+            <title>Challenge 4</title>
+      </head>
+
+      <body>
+            <main>
+                  <h1>Contact form</h1>
+
+                  <form action="https://example.com/contact-form" method="post">
+                         <fieldset>
+                              <legend>Personal information</legend>
+
+                              <p>
+                              <label for="name">Name:</label>
+                              <input type="text" name="name" id="name" required>
+                         </p>
+
+                         <p>
+                              <label for="email">Email:</label>
+                              <input type="email" name="email" id="email" required>
+                         </p>
+
+                         <p>
+                              <label for="phone">Phone:</label>
+                              <input type="tel" name="phone" id="phone">
+                         </p>
+                         </fieldset>
+
+                         <fieldset>
+                              <legend>Message content</legend>
+
+                              <p>
+                              <label for="subject">Subject</label>
+                              <input type="text" name="subject" id="subject" required>
+                         </p>
+
+                         <p>
+                              <label for="message">Message</label>
+                              <textarea name="message" id="message" minlength="120" maxlength="300" required></textarea>
+                         </p>
+                         </fieldset>
+
+                         <button type="submit">Submit</button>
+                  </form>
+            </main>
+      </body>
+</html>

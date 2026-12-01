@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+      <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <title>Challenge 6</title>
+      </head>
+
+      <body>
+            <header>
+                  <nav>
+                        <ul>
+                              <li><a href="#home">Home</a></li>
+                              <li><a href="#about">About</a></li>
+                              <li><a href="#projects">Projects</a></li>
+                              <li><a href="#contact">Contact</a></li>
+                        </ul>
+                  </nav>
+            </header>
+
+            <main>
+                  <article id="home">
+                                          <h1>Welcome to my page</h1>
+                  <p>This is the home page of this website. The fragment link "home" links to this section.</p>
+                  <img src="me.jpg" alt="an image of me sitting on a chair">
+                  </article>
+
+                  <article id="about">
+                        <h2>About section</h2>
+                        <p>This is the about section of this page. the about fragment link links to this section</p>
+                  </article>
+
+                  <article id="projects">
+                        <h2>Projects</h2>
+                        <p>A list of all my projects</p>
+                        <ul>
+                              <li>A task manager</li>
+                              <li>Habit tracker</li>
+                        </ul>
+                  </article>
+
+                  <article id="contact">
+                        <h2>Contact section</h2>
+                        <p>This is the contact section of this page</p>
+
+                        <form action="https://example.com/contact-form" method="post">
+                         <fieldset>
+                              <legend>Personal information</legend>
+
+                              <p>
+                              <label for="name">Name:</label>
+                              <input type="text" name="name" id="name" required>
+                         </p>
+
+                         <p>
+                              <label for="email">Email:</label>
+                              <input type="email" name="email" id="email" required>
+                         </p>
+
+                         <p>
+                              <label for="phone">Phone:</label>
+                              <input type="tel" name="phone" id="phone">
+                         </p>
+                         </fieldset>
+
+                         <fieldset>
+                              <legend>Message content</legend>
+
+                              <p>
+                              <label for="subject">Subject</label>
+                              <input type="text" name="subject" id="subject" required>
+                         </p>
+
+                         <p>
+                              <label for="message">Message</label>
+                              <textarea name="message" id="message" minlength="120" maxlength="300" required></textarea>
+                         </p>
+                         </fieldset>
+
+                         <button type="submit">Submit</button>
+                  </form>
+                  </article>
+            </main>
+      </body>
+</html>
